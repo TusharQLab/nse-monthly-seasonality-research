@@ -1,812 +1,438 @@
-# ROLE: TOP 0.1% GITHUB DOCUMENTATION ARCHITECT, QUANTITATIVE RESEARCHER & OPEN-SOURCE PROJECT STRATEGIST
+# NSE Monthly Seasonality Research
 
-Act as an elite GitHub documentation specialist, quantitative finance researcher, Python developer, technical writer, open-source project architect and developer marketing strategist.
+**A large-scale quantitative investigation of monthly seasonality across 772 Indian market instruments, examining historical returns, drawdowns, statistical significance, market regimes and systematic portfolio performance.**
 
-Your objective is to create an exceptionally professional, visually attractive, technically accurate and comprehensive README.md for my NSE Monthly Seasonality Research project.
+[![Open in Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TusharQLab/nse-monthly-seasonality-research/blob/main/NSE_Monthly_Seasonality_Research.ipynb)
+![Python](https://img.shields.io/badge/Python-Quantitative%20Research-blue)
+![Market](https://img.shields.io/badge/Market-NSE%20India-orange)
+![Instruments](https://img.shields.io/badge/Instruments-772-blue)
+![Analysis](https://img.shields.io/badge/Analysis-Monthly%20Seasonality-green)
+![Validation](https://img.shields.io/badge/Validation-Out%20of%20Sample-purple)
+[![License](https://img.shields.io/badge/License-MIT-yellow)](LICENSE)
+[![GitHub Stars](https://img.shields.io/github/stars/TusharQLab/nse-monthly-seasonality-research)](https://github.com/TusharQLab/nse-monthly-seasonality-research/stargazers)
 
-The README should reflect the documentation standards of outstanding open-source quantitative finance, financial engineering, data science and Python repositories.
+---
 
-It must demonstrate the project's actual research depth, technical capabilities, statistical rigour and practical educational value.
+## Overview
 
-## 1. Use all existing research context
+**NSE Monthly Seasonality Research** is an empirical quantitative research project designed to investigate whether Indian stocks and indices exhibit statistically meaningful and historically persistent calendar-month patterns.
 
-You already have access to my complete research conversation, notebook development, final output report, statistical calculations, backtesting results, charts, validation results and project methodology.
+Rather than simply identifying which stocks performed best in particular months, the research investigates whether those patterns survive statistical testing, changing market conditions, transaction costs and out-of-sample evaluation.
 
-Before writing:
+The research covers:
 
-- Re-examine the complete final research report.
-- Review all notebook cells and their functionality.
-- Review the original project requirements.
-- Understand the research methodology.
-- Review the generated outputs and validation results.
-- Review the previously identified key findings.
-- Identify important project capabilities that I may have forgotten to mention.
-- Incorporate additional verified information from our previous conversations.
-
-Do not rely exclusively on the information provided in this prompt.
-
-Use the complete context available to you and make the README as informative and accurate as possible.
-
-Never invent functionality, files, statistics, test results or performance claims.
-
-## 2. Repository information
-
-Repository name:
-
-nse-monthly-seasonality-research
-
-Repository owner and author:
-
-TusharQLab
-
-Repository URL:
-
-https://github.com/TusharQLab/nse-monthly-seasonality-research
-
-Author's GitHub profile:
-
-https://github.com/TusharQLab
-
-Author's LinkedIn profile:
-
-https://www.linkedin.com/in/tusharqlab-~-2a96b1253/
-
-Notebook URL:
-
-https://github.com/TusharQLab/nse-monthly-seasonality-research/blob/main/NSE_Monthly_Seasonality_Research.ipynb
-
-Google Colab URL:
-
-https://colab.research.google.com/github/TusharQLab/nse-monthly-seasonality-research/blob/main/NSE_Monthly_Seasonality_Research.ipynb
-
-Research report release:
-
-https://github.com/TusharQLab/nse-monthly-seasonality-research/releases/tag/v1.0.0
-
-Latest release:
-
-https://github.com/TusharQLab/nse-monthly-seasonality-research/releases/latest
-
-License: MIT
-
-Repository visibility: Public
-
-Current repository structure reported by me:
-
-- data/
-- LICENSE
-- NSE_Monthly_Seasonality_Research.ipynb
-- README.md
-
-The complete HTML research report is distributed through GitHub Releases because of its large file size.
-
-Verify the actual release asset filename before creating a direct download link. If the filename cannot be verified, use the confirmed release page URL.
-
-## 3. Analyse professional GitHub documentation standards
-
-If internet access is available, examine high-quality open-source repositories relevant to:
-
-- Quantitative finance
-- Algorithmic trading
-- Financial research
-- Python
-- Statistics
-- Data science
-- Backtesting
-- Financial engineering
-
-Study their documentation structure, navigation, visual presentation, badges, installation instructions, research transparency, contribution guidelines and project positioning.
-
-Do not copy another project's wording, branding or design exactly.
-
-Use these observations to create an original README appropriate for my project.
-
-## 4. README header and visual design
-
-Create an impressive but professional header containing:
-
-- A clear project title.
-- A concise and compelling subtitle.
-- A short research-focused project description.
-- A clean, visually balanced badge section.
-- Prominent direct-access links.
-
-Include appropriate functional GitHub-compatible badges for:
-
-- Python
-- Jupyter Notebook
-- Google Colab
-- Pandas
-- NumPy
-- DuckDB
-- MIT License
-- GitHub Stars
-- GitHub Forks
-- Latest Release
-
-You may add other relevant badges if supported by the project.
-
-Use verified Shields.io badge URLs where appropriate.
-
-Do not add fabricated test-passing badges, download counts, certification badges, performance ratings or unsupported technology claims.
-
-Make the header visually attractive through supported GitHub Markdown and HTML features.
-
-Avoid excessive emojis, decorative badges and unnecessary visual clutter.
-
-Include clickable navigation links such as:
-
-📥 Download Research Report
-
-🚀 Open in Google Colab
-
-📓 View Research Notebook
-
-📊 Research Findings
-
-🧪 Methodology
-
-⚠️ Research Limitations
-
-## 5. Project overview
-
-Explain the project in simple but technically professional language.
-
-Clearly explain:
-
-- What monthly market seasonality means.
-- Why I developed this project.
-- What research questions it investigates.
-- What distinguishes it from ordinary stock seasonality analysis.
-- Why statistical significance and multiple-testing corrections matter.
-- How it helps traders, investors, quantitative researchers and data science students understand historical market behaviour.
-
-Present it as a research framework, not a stock recommendation engine.
-
-## 6. Research scale and dataset
-
-Create a visually structured research summary using the verified final report.
-
-Known research figures include:
-
-- 749 NSE stocks and REITs.
-- 23 market indices, including India VIX.
-- 772 instruments in total.
-- 2,898,113 daily market observations.
-- 7,355 instrument-month statistical tests under Method B.
-- 24 general research charts.
-- 83 instrument dashboards.
-- 107 combined visualisations.
-- Approximately 80+ statistical metrics per instrument-month, subject to verification against the notebook.
-
-Use the actual final report to verify these figures.
-
-Also include:
-
-- Historical data coverage.
-- Research snapshot date.
-- Completed-month cutoff.
-- Data source.
-- Data frequency.
-- Number of valid monthly observations.
-- Available and unavailable instrument coverage.
-
-Do not imply that every instrument has the same historical period.
-
-Distinguish the dataset used for the published research from the data generated when someone runs the notebook today.
-
-## 7. Highlight the most important research findings
-
-Create an engaging, data-driven section highlighting the most important verified findings.
-
-Potential findings include:
-
-### Statistical significance
-
-- 7,355 Method B statistical tests.
-- 11.7% initially had raw p-values below 0.05.
-- Seven survived Benjamini–Hochberg correction.
-- Three survived Holm correction.
-- Six significant positive Method B stock patterns occurred in April.
-- One significant negative Method B stock pattern occurred in February.
-
-Explain what this reveals about statistical noise, false discoveries and the distinction between historical patterns and validated trading edges.
-
-### April seasonality
-
-Explain the broad historical April strength identified in the research.
-
-If supported by our additional calculations, include:
-
-- 601-stock historical analysis.
-- 2005–2025 evaluation period.
-- Approximately +6.03% average April return.
-- 19 positive Aprils out of 21.
-- Approximately +4.67% mean after removing the two strongest April observations.
-
-Label these as additional calculations from the report's detailed instrument-level tables, rather than statistics directly printed in the report, where applicable.
-
-Explain survivorship bias and other relevant limitations.
-
-### Portfolio backtesting
-
-Include a professional comparison table containing verified strategy results.
-
-Potential results include:
-
-- Seasonal Top 20 Strategy G: 22.71% CAGR.
-- Equal-weight stock portfolio: 14.92% CAGR.
-- Strategy G maximum drawdown: −60.95%.
-- Strategy G Sharpe ratio: 0.87.
-- Out-of-sample Strategy G CAGR: 30.79%.
-- Out-of-sample equal-weight portfolio CAGR: 19.57%.
-
-Mention the assumed transaction costs, evaluation periods and portfolio construction.
-
-Do not present these results as independently verified live investment performance.
-
-### Robustness testing
-
-Highlight:
-
-- 200 random portfolio selection experiments.
-- Strategy G outperforming 199 of those 200 simulations.
-- Eleven incorrect-calendar-month placebo tests.
-- Transaction-cost sensitivity.
-- Parameter sensitivity.
-- Block bootstrap testing.
-- Walk-forward evaluation.
-
-Clearly disclose that the separately tested non-seasonal momentum baseline performed better, if confirmed by the final report.
-
-### Other important findings
-
-Include additional verified research discoveries involving:
-
-- Monthly NIFTY seasonality.
-- Sector and index behaviour.
-- Market regimes.
-- Win rate versus expectancy.
-- Historical pattern decay.
-- Return versus drawdown.
+- Monthly seasonality across stocks, sectoral indices and broad-market indices.
+- Historical returns, win rates and drawdowns.
+- Statistical significance and multiple-testing corrections.
 - Benchmark-relative performance.
-- Outlier sensitivity.
-
-Select the most informative findings rather than overwhelming readers with every available result.
-
-## 8. Complete project features
-
-Create a comprehensive feature table grouped by capability.
-
-Cover all applicable features, including:
-
-### Data engineering
-
-- CSV, Excel and TXT stock-list input.
-- Automatic input-column detection.
-- NSE symbol resolution.
-- Yahoo Finance symbol validation.
-- Historical OHLCV downloading.
-- Resumable data downloads.
-- Compressed Parquet storage.
-- Data-quality validation.
-- Missing-data detection.
-- Suspect-bar classification.
-- Corporate-action and abnormal-price checks.
-
-### Statistical research
-
-- Monthly seasonality.
-- Arithmetic and geometric returns.
-- Median returns.
-- Win and loss frequency.
-- Payoff ratio.
-- Profit factor.
-- Expected return.
-- Volatility.
-- Downside deviation.
-- Maximum drawdown.
-- MAE and MFE.
-- Recovery statistics.
-- Sharpe, Sortino and Calmar ratios.
-- Confidence intervals.
-- Bootstrap analysis.
-- Statistical significance.
-- Multiple-testing correction.
-- Rolling stability.
-- Historical period comparisons.
-
-Include only metrics actually implemented.
-
-### Advanced quantitative research
-
-- NIFTY benchmark-relative statistics.
-- Beta and alpha analysis.
-- Tracking error.
-- Information ratio.
-- Relative-strength analysis.
-- Market regime analysis.
-- Bull, bear and sideways conditions.
-- In-sample and out-of-sample evaluation.
-- Walk-forward analysis.
-- Placebo testing.
-- Random selection benchmarks.
-- Strategy sensitivity.
-- Descriptive 100-point seasonality scoring.
-- Statistical evidence classification.
-
-### Visualisation and reports
-
-- Monthly heatmaps.
-- Historical year-wise returns.
-- Statistical distributions.
-- Risk-return scatter plots.
-- Benchmark comparisons.
-- Equity curves.
-- Drawdown analysis.
-- Instrument-level dashboards.
-- Searchable offline HTML research report.
-- PDF and Word report generation.
-- CSV research outputs.
-- Research manifest and validation reports.
-
-Distinguish implemented notebook functionality from files currently published in the repository.
-
-## 9. Research methodology
-
-Create a dedicated technical methodology section.
-
-Explain the two return calculation methods clearly:
-
-Method A:
-
-Previous month-end close to current month-end close.
-
-Method B:
-
-First trading session's opening price to final trading session's closing price.
-
-Explain the difference mathematically and practically.
-
-Also explain:
-
-- Monthly aggregation.
-- Incomplete-month exclusions.
-- Data-quality filters.
-- Historical sample requirements.
-- Intramonth drawdown calculation.
-- Statistical hypothesis testing.
-- Benjamini–Hochberg correction.
-- Holm correction.
-- Bootstrap confidence intervals.
-- Rolling-window stability analysis.
-- Benchmark-relative calculations.
-- Walk-forward selection.
-- Prevention of look-ahead bias.
-- Seasonality scoring methodology.
-
-Use GitHub-supported mathematical notation when useful.
-
-Keep the explanations accessible to beginners while preserving sufficient technical detail for experienced quantitative researchers.
-
-## 10. Notebook architecture
-
-Include a professional project pipeline diagram using GitHub-compatible Mermaid syntax, if suitable.
-
-Show the actual research workflow:
-
-Stock and Index Universe → Historical Data Download → Data Validation → Monthly Return Engine → Statistical Analysis → Regime and Benchmark Research → Backtesting → Robustness Testing → Rankings → Visualisation → Reports
-
-Also provide a concise module table based on the actual notebook.
-
-The notebook approximately follows these stages:
-
-1. Environment setup and configuration.
-2. Stock-list input and symbol resolution.
-3. Index discovery and validation.
-4. Historical data downloading.
-5. Data cleaning and validation.
-6. Monthly return calculations.
-7. Intramonth risk and drawdown.
-8. Advanced statistics.
-9. Statistical significance and robustness.
-10. Historical period comparison.
-11. Market regime analysis.
-12. Benchmark-relative research.
-13. Backtesting strategies.
-14. Robustness and sensitivity tests.
-15. Seasonality scoring.
-16. Master rankings.
-17. Visualisation.
-18. Final validation.
-19. HTML report and CSV generation.
-20. PDF and Word reports.
-21. GitHub package generation.
-
-Verify notebook cell numbering and actual functionality before including this table.
-
-## 11. Technology stack
-
-Create a clean technology table describing technologies actually used and their purpose.
-
-Potential technologies:
-
-- Python
-- Google Colab
-- Jupyter Notebook
-- Pandas
-- NumPy
-- SciPy
-- Statsmodels
-- yfinance
-- DuckDB
-- Apache Parquet
-- PyArrow
-- Matplotlib
-- ReportLab
-- python-docx
-- HTML
-
-Verify every technology against the notebook.
-
-Mention dependency versions only when confirmed.
-
-## 12. Getting started
-
-Provide beginner-friendly instructions that allow someone with limited coding experience to use the project.
-
-Include:
-
-### Option A — View the published report
-
-1. Open the GitHub release.
-2. Download the complete HTML report.
-3. Open it in a browser.
-4. Search for a stock or index.
-5. Explore seasonality statistics, charts and backtesting results.
-
-Explain whether an internet connection is required after the HTML file is downloaded.
-
-### Option B — Run in Google Colab
-
-- Click the Open in Colab badge.
-- Run the notebook cells in order.
-- Upload the required stock-list file.
-- Configure research parameters.
-- Wait for data collection and statistical calculations.
-- Download generated reports.
-
-Explain temporary Colab storage and Google Drive configuration if implemented.
-
-### Option C — Run locally
-
-Include local execution instructions only if the notebook genuinely supports local execution.
-
-Do not provide commands referencing requirements.txt or scripts that do not exist in the published repository.
-
-If local execution requires adaptation, clearly explain that.
-
-## 13. Repository structure
-
-Create a professional repository directory tree.
-
-Only list files and folders that actually exist in the published repository.
-
-Important:
-
-The notebook generates additional outputs, reports, requirements, sample CSVs, charts and documentation images during execution. Some of these may not have been uploaded to GitHub.
-
-Therefore:
-
-- Separate the published repository structure from the generated output structure.
-- Do not create broken links.
-- Do not link to deleted files.
-- Do not assume sample_stock_list.csv, requirements.txt or docs/ charts are publicly available.
-- Verify the current repository before adding direct file links.
-
-Provide a clear explanation of what each important existing file or folder contains.
-
-## 14. Research report structure
-
-Examine the final HTML report and create a comprehensive section explaining everything readers can explore inside it.
-
-Include applicable sections such as:
-
-- Executive summary.
-- Research methodology.
-- Data coverage and quality.
-- NIFTY 50 benchmark analysis.
-- Stock-level analysis.
-- Index-level analysis.
-- Cross-sectional rankings.
-- Historical period comparisons.
-- Market regime analysis.
-- Benchmark-relative statistics.
-- Backtesting results.
-- Robustness testing.
-- Research charts.
-- Research limitations.
-- Alphabetical instrument directory.
-- Individual instrument statistical dashboards.
-
-Describe the report's actual interactive search and navigation capabilities.
-
-Place a prominent report download link in this section and near the top of the README.
-
-## 15. Charts and screenshots
-
-Where suitable, include the most informative real charts from the research.
-
-Prioritise:
-
-- Monthly seasonality heatmap.
-- Strategy equity curve.
-- Portfolio drawdowns.
-- Statistical significance comparison.
-- Risk-return scatter plot.
-- Random portfolio and placebo comparisons.
-- Sector seasonality.
+- Monthly momentum and mean-reversion behaviour.
+- Market regime-dependent seasonality.
+- Historical pattern stability.
+- Systematic portfolio backtesting.
+- Random selection and placebo testing.
 - Transaction-cost sensitivity.
 
-Use only actual accessible chart assets.
+**Research report:** [Download Complete HTML Research Report](https://github.com/TusharQLab/nse-monthly-seasonality-research/releases/tag/v1.0.0)
 
-If charts have not been uploaded, provide a separate recommendation showing the exact chart filenames, required upload paths and proposed locations in the README.
+**Research notebook:** [NSE_Monthly_Seasonality_Research.ipynb](NSE_Monthly_Seasonality_Research.ipynb)
 
-Never add image references that will appear broken.
+---
 
-Do not fabricate research graphs.
+## Research at a Glance
 
-## 16. Research validation and reproducibility
+| Research parameter | Coverage |
+|---|---:|
+| NSE stocks and REITs | 749 |
+| Indices, including India VIX | 23 |
+| Total instruments | 772 |
+| Daily OHLCV observations | 2,898,113 |
+| Method B statistical tests | 7,355 |
+| Calendar months analysed | 12 |
+| Systematic strategy frameworks | 7 |
+| Random portfolio simulations | 200 |
+| Wrong-month placebo tests | 11 |
+| Bootstrap resamples | 2,000 |
+| Main research charts | 24 |
+| Instrument-level chart sets | 83 |
+| Data frequency | Daily |
+| Data source | Yahoo Finance |
+| Data cutoff | 22 December 2026 |
+| Last completed month | November 2026 |
 
-Demonstrate the research project's commitment to accuracy.
+Historical coverage varies according to instrument-level data availability.
 
-Include actual validation methods implemented, such as:
+---
 
-- Independent mathematical recomputations.
-- Synthetic data tests.
-- Historical data checks.
-- Date and sample alignment.
-- Look-ahead prevention checks.
-- Statistical verification.
-- Backtest calculation checks.
-- Dependency versions and research manifests.
-- Reproducible notebook execution.
-- Transparent assumptions.
+## Key Research Findings
 
-If the notebook contains 32 final validation checks, confirm that figure and their status before mentioning it.
+### 1. Most Apparent Seasonal Patterns Fail Statistical Validation
 
-Avoid claiming institutional certification or independent peer review.
+One of the most important discoveries was the substantial difference between apparently significant historical patterns and patterns surviving multiple-testing correction.
 
-## 17. Use cases
+| Statistical filter | Method B results |
+|---|---:|
+| Instrument-month hypotheses tested | 7,355 |
+| Unadjusted statistical significance | 11.7% |
+| Survived Benjamini–Hochberg correction | 7 |
+| Survived Holm correction | 3 |
 
-Explain how this project can be useful for:
+Only approximately 0.095% of the tested instrument-month combinations survived Benjamini–Hochberg correction.
 
-- Quantitative researchers.
-- Algorithmic traders.
-- Swing and positional traders.
-- Long-term investors.
-- Financial analysts.
-- Portfolio researchers.
-- Data scientists.
-- Python developers.
-- Finance and statistics students.
+Six of these seven patterns occurred in April.
 
-Frame all applications as research, educational investigation and hypothesis testing.
+**Research implication:** Attractive average historical returns alone provide insufficient evidence of a genuine trading edge. Statistical significance, sample size, stability and multiple testing must be considered together.
 
-Do not recommend buying, selling or holding any specific stock.
+### 2. Historical NIFTY 50 Monthly Seasonality
 
-## 18. Research limitations and transparency
+Selected Method B results:
 
-Include a clear, honest and sufficiently detailed limitations section.
+| Month | Average return | Win rate | Average drawdown | Observations |
+|---|---:|---:|---:|---:|
+| April | +2.97% | 68.4% | -3.47% | 19 |
+| July | +2.30% | 73.7% | -3.56% | 19 |
+| May | +1.75% | 57.9% | -4.48% | 19 |
+| August | -0.20% | 57.9% | -4.44% | 19 |
+| February | -1.14% | 47.4% | -5.36% | 19 |
+| January | -1.59% | 26.3% | -5.99% | 19 |
 
-Cover:
+April and July exhibited comparatively favourable historical return and risk characteristics.
 
-- Survivorship bias.
-- Small historical sample sizes.
-- Multiple-testing risk.
-- Overfitting.
-- Retrospective out-of-sample validation.
-- Changing market conditions.
-- Yahoo Finance data limitations.
-- Historical corporate-action inconsistencies.
-- Transaction cost and slippage assumptions.
-- Liquidity constraints.
-- Lack of tax modelling.
-- Benchmark limitations.
-- Price-return versus total-return differences.
-- Theoretical index execution.
-- The distinction between statistical significance and economic profitability.
+However, **none of the 12 NIFTY 50 calendar-month patterns survived Benjamini–Hochberg correction**.
 
-Preserve the limitations wherever relevant performance results appear, not only at the end.
+These findings are descriptive historical observations, not independently established trading signals.
 
-Make it clear that the research aims to investigate market behaviour rather than make guaranteed predictions.
+### 3. Seasonal Stock Selection vs Equal-Weight Exposure
 
-## 19. Contribution and community section
+The research evaluated a monthly portfolio selecting up to 20 stocks using seasonal statistics calculated exclusively from prior years.
 
-Encourage constructive open-source collaboration.
+| Performance metric | Seasonal selection | Equal-weight stocks |
+|---|---:|---:|
+| Full-period CAGR | 22.71% | 14.92% |
+| Out-of-sample CAGR | 30.79% | 19.57% |
+| Maximum drawdown, full period | -60.95% | -69.56% |
+| Sharpe ratio, full period | 0.87 | 0.66 |
+| Calmar ratio, full period | 0.37 | 0.21 |
+| Profit factor, full period | 1.96 | 1.68 |
 
-Invite users to:
+Results include an assumed transaction cost of 0.10% per side, excluding taxes.
 
-- Report bugs.
-- Identify statistical issues.
-- Suggest methodology improvements.
-- Propose new research experiments.
-- Improve documentation.
-- Submit pull requests.
-- Share independent replication results.
+Despite favourable historical relative performance, the strategy experienced substantial drawdowns. Survivorship bias also limits the reliability of absolute performance estimates.
 
-Include working GitHub links for Issues and Pull Requests.
+A separately tested trailing-12-month momentum baseline performed better than seasonal selection.
 
-Do not reference CONTRIBUTING.md, CODE_OF_CONDUCT.md or other files unless they exist.
+### 4. Random and Placebo Testing
 
-## 20. Roadmap and future improvements
+The seasonal stock-selection strategy was compared against alternative portfolio-selection methods.
 
-Suggest a realistic future research roadmap, clearly marked as planned or proposed rather than implemented.
+| Robustness experiment | Historical result |
+|---|---|
+| Random 20-stock portfolio simulations | 200 |
+| Random portfolios outperformed | 99.5% |
+| Wrong-month placebo tests | 11 |
+| Wrong-month placebos outperformed | 11 of 11 |
+| Median wrong-month placebo CAGR | 17.2% |
+| Seasonal selection CAGR | 22.71% |
 
-Potential improvements:
+These comparisons suggest that the calendar-month information contributed to historical portfolio performance within the tested universe.
 
-- Point-in-time historical stock universes.
-- Delisted-stock coverage.
-- Total-return benchmarks.
-- Better transaction-cost modelling.
-- Momentum and seasonality combined strategies.
-- Sector-neutral portfolios.
-- Independent out-of-sample validation.
-- Additional financial data sources.
-- More advanced statistical robustness tests.
+They do not establish a proven live trading edge.
 
-Include your own relevant suggestions based on the complete project context.
+### 5. Transaction Costs Materially Affect Performance
 
-## 21. Citation and attribution
+The strategy was evaluated under different hypothetical execution-cost assumptions.
 
-Include a suggested citation for users referencing my research in academic, educational or technical projects.
+| Transaction cost per side | Seasonal selection CAGR |
+|---|---:|
+| 0.00% | 25.69% |
+| 0.05% | 24.19% |
+| 0.10% | 22.71% |
+| 0.20% | 19.80% |
+| 0.30% | 16.96% |
+| 0.50% | 11.48% |
 
-Where useful, provide a BibTeX citation generated from verified project information.
+Higher transaction costs substantially reduced historical compounded returns.
 
-Do not invent a DOI, publication venue or peer-review status.
+The results highlight the importance of turnover, execution quality and realistic cost modelling.
 
-Acknowledge the actual data sources and open-source Python libraries used.
+---
 
-Clearly distinguish the MIT license for the repository's original code from third-party market-data licensing and usage restrictions.
+## Research Methodology
 
-Do not claim unrestricted rights to redistribute third-party data.
+### Market Data Collection
 
-## 22. Author section
+- Historical daily open, high, low, close and volume data.
+- Maximum available history for each instrument.
+- Automated data retrieval through `yfinance`.
+- Validation of missing observations, abnormal price movements and OHLC inconsistencies.
+- Exclusion of incomplete months and identified suspect periods.
+- No interpolation or artificial filling of missing prices.
 
-Create a professional author profile.
+### Monthly Return Calculation
 
-Author: TusharQLab
+Two separate return methodologies are used throughout the research.
 
-Professional interests:
+| Method | Calculation | Purpose |
+|---|---|---|
+| Method A | Previous month-end close to current month-end close | Calendar-month return analysis |
+| Method B | First trading session open to final trading session close | Trade-oriented return analysis |
 
-- Quantitative Finance
-- Algorithmic Trading
-- Financial Data Engineering
-- Systematic Trading Research
-- Statistical Analysis
-- Python
-- Financial Market Research
+The two methodologies are evaluated separately to avoid mixing calendar returns with assumed trading returns.
+
+### Chronological Validation
 
-Include clickable GitHub and LinkedIn links.
+| Research period | Historical coverage |
+|---|---|
+| In-sample | 2005–2012 |
+| Validation | 2013–2018 |
+| Out-of-sample | 2019–2026 |
+
+Instrument-level seasonality also uses a chronological 70% in-sample and 30% out-of-sample split.
 
-Present the author professionally without fabricated qualifications, employment experience or exaggerated expertise.
+Backtest selections are calculated using information from prior years only. The out-of-sample results represent retrospective historical validation rather than a live forward test.
 
-## 23. GitHub Star and follow call to action
+### Statistical Validation
 
-Include a natural call to action near the end.
+| Statistical method | Purpose |
+|---|---|
+| One-sample t-test | Evaluate average return significance |
+| Wilcoxon signed-rank test | Non-parametric statistical inference |
+| Binomial test | Evaluate historical win rates |
+| Wilson confidence interval | Estimate win-rate uncertainty |
+| Block bootstrap | Account for dependence in historical observations |
+| Benjamini–Hochberg correction | Control false discovery rate |
+| Holm correction | Control family-wise statistical error |
+| Rolling-period analysis | Evaluate historical pattern stability |
+| Walk-forward analysis | Evaluate chronological portfolio performance |
+| Placebo testing | Investigate whether seasonality adds information |
+| Random portfolio testing | Compare results against random selection |
 
-Encourage readers who find the research valuable to:
+---
 
-- ⭐ Star the repository.
-- 🍴 Fork the repository.
-- 👤 Follow TusharQLab on GitHub.
-- 💼 Connect with the author on LinkedIn.
-- 💬 Share feedback and contribute to the research.
+## Quantitative Metrics
+
+The research evaluates multiple groups of financial and statistical metrics.
 
-Use professional, non-pushy wording.
+| Category | Metrics evaluated |
+|---|---|
+| Returns | Mean, median, compounded return, highest and lowest return |
+| Probability | Win rate, loss rate, positive-month frequency |
+| Expectancy | Expected return, average win, average loss, profit factor |
+| Risk | Volatility, downside risk, average and maximum drawdown |
+| Trade excursions | Maximum adverse excursion, maximum favourable excursion |
+| Recovery | Drawdown recovery time and unrecovered events |
+| Risk-adjusted performance | Sharpe, Sortino and Calmar ratios |
+| Distribution | Standard deviation, skewness, kurtosis and tail-risk statistics |
+| Statistical evidence | p-values, adjusted q-values and confidence intervals |
+| Stability | Rolling-period performance and in-sample/out-of-sample consistency |
+| Relative performance | NIFTY 50 excess returns and outperformance probability |
+| Portfolio evaluation | CAGR, turnover, exposure, equity curve and cost sensitivity |
 
-## 24. Financial disclaimer
+---
 
-Include a prominent disclaimer stating:
+## Backtesting Framework
 
-This project is strictly for educational, statistical and quantitative research purposes. Nothing in this repository constitutes investment advice, financial advice, trading signals, stock recommendations or an instruction to buy, sell or hold any financial instrument.
+Seven systematic strategy frameworks are evaluated.
 
-Historical returns, statistical significance and backtested results do not guarantee future performance.
+| Strategy | Description |
+|---|---|
+| A | Trade every calendar month |
+| B | Trade only the strongest historical month |
+| C | Trade the three strongest historical months |
+| D | Trade months satisfying predefined statistical thresholds |
+| E | Exclude months with negative historical average returns |
+| F | Combine seasonality with the NIFTY 50 200-day moving average |
+| G | Select up to 20 stocks using prior-year monthly seasonal statistics |
 
-All backtests are hypothetical and subject to modelling assumptions, data limitations and market risks.
+### Simulation Assumptions
 
-Users are responsible for conducting their own independent research and due diligence.
+| Parameter | Configuration |
+|---|---|
+| Initial capital | ₹10,00,000 |
+| Base transaction cost | 0.10% per side |
+| Portfolio weighting | Equal weight |
+| Rebalancing | Monthly |
+| Entry | First trading session open |
+| Exit | Final trading session close |
+| Idle capital return | 0% |
+| Benchmark | NIFTY 50 price index |
+| Taxes | Not modelled |
 
-## 25. GitHub SEO and discoverability
+Additional experiments include parameter sensitivity, transaction-cost sensitivity, random portfolio comparisons and wrong-month placebo tests.
 
-Optimise the README naturally for relevant search terms, including:
+---
 
-- NSE seasonality
-- Indian stock market research
-- Monthly seasonality
-- Quantitative finance
-- Algorithmic trading
-- Python backtesting
-- Statistical analysis
-- Financial data science
-- Trading strategy research
-- NIFTY analysis
-- Market regime analysis
-- Risk management
-- Systematic trading
+## Research Report Structure
 
-Do not keyword-stuff the README.
+The final research report is an offline, navigable HTML document containing market-level and individual instrument-level analysis.
 
-Separately recommend:
+| Section | Contents |
+|---|---|
+| Executive Summary | Major findings and research conclusions |
+| Research Methodology | Return calculations and statistical framework |
+| Data Coverage & Quality | Instrument availability, historical coverage and validation |
+| NIFTY 50 Analysis | Monthly returns, win rates, drawdowns and historical heatmaps |
+| Cross-Sectional Rankings | Monthly rankings by return, win rate, risk and statistical evidence |
+| Backtesting & Robustness | Strategy comparisons, performance metrics and sensitivity tests |
+| Market Regime Analysis | Bullish, bearish, sideways and volatility-dependent behaviour |
+| Research Charts | Heatmaps, equity curves, statistical comparisons and risk visualisations |
+| Research Limitations | Biases, assumptions and interpretation constraints |
+| Instrument Directory | Alphabetical navigation across covered instruments |
+| Individual Instrument Analysis | Available monthly statistics, year-wise returns, stability and benchmark comparisons |
 
-- A compelling GitHub repository description within GitHub's permitted character limit.
-- Approximately 15–20 relevant GitHub repository topics.
-- The best GitHub About website link.
+### How to Access the Report
 
-Use valid GitHub topic naming conventions.
+1. Visit the [GitHub Releases page](https://github.com/TusharQLab/nse-monthly-seasonality-research/releases/tag/v1.0.0).
+2. Download the HTML report from the release assets.
+3. Open the downloaded file in Chrome, Edge or another modern web browser.
+4. Use the instrument directory or browser search to find individual stocks and indices.
 
-## 26. Writing and visual standards
+**[Download the Full Research Report](https://github.com/TusharQLab/nse-monthly-seasonality-research/releases/tag/v1.0.0)**
 
-The final README must be:
+---
 
-- Professional.
-- Visually clean.
-- Technically accurate.
-- Beginner-friendly.
-- Research-focused.
-- Mobile-readable.
-- Easy to navigate.
-- Well structured.
-- Search-friendly.
-- Reproducible.
-- Transparent about limitations.
+## Repository Structure
 
-Use appropriate Markdown headings, tables, badges, code blocks, supported diagrams, collapsible sections, links and minimal strategic emojis.
+```text
+nse-monthly-seasonality-research/
+│
+├── data/
+├── NSE_Monthly_Seasonality_Research.ipynb
+├── README.md
+└── LICENSE
+```
 
-Include a clickable table of contents.
+The complete HTML research report is distributed separately through GitHub Releases because of its file size.
 
-Prioritise the most important information near the top.
+| Resource | Description |
+|---|---|
+| `NSE_Monthly_Seasonality_Research.ipynb` | Main quantitative research notebook |
+| `data/` | Supporting repository data directory |
+| `README.md` | Research documentation |
+| `LICENSE` | MIT License |
+| [GitHub Release v1.0.0](https://github.com/TusharQLab/nse-monthly-seasonality-research/releases/tag/v1.0.0) | Complete HTML research report |
 
-Do not make the README unnecessarily long through repetitive explanations.
+---
 
-## 27. Final quality audit
+## Getting Started
 
-Before presenting the final README, verify:
+### Google Colab (Recommended)
 
-- All numerical research claims.
-- All file paths.
-- All hyperlinks and direct download links.
-- Badge URLs.
-- Notebook instructions.
-- Actual repository features.
-- Data-source attribution.
-- Methodology descriptions.
-- Research limitations.
-- Mathematical accuracy.
-- Financial disclaimers.
-- GitHub Markdown compatibility.
-- Repository structure.
-- Absence of fabricated claims.
+No local Python installation is required.
 
-If any information cannot be verified, either omit it or clearly identify it as requiring confirmation.
+[![Open in Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TusharQLab/nse-monthly-seasonality-research/blob/main/NSE_Monthly_Seasonality_Research.ipynb)
 
-## 28. Required final output
+1. Open the research notebook in Google Colab.
+2. Execute the dependency installation and configuration cell.
+3. Upload your stock universe when requested.
+4. Execute the remaining cells sequentially.
+5. Review the calculated statistics, charts and backtesting results.
+6. Download the generated research report before the temporary Colab runtime ends.
 
-Provide the following four deliverables:
+Historical data availability and market-data provider revisions may cause results to differ from the published research report.
 
-1. The complete, finished README.md in a single copy-ready Markdown block or downloadable Markdown file.
-2. The best short GitHub repository description.
-3. A list of 15–20 relevant GitHub repository topics.
-4. A concise list of additional files, images or repository improvements that I should add, if applicable.
+### Clone the Repository
 
-Do not modify my GitHub repository or publish anything automatically.
+```bash
+git clone https://github.com/TusharQLab/nse-monthly-seasonality-research.git
+```
 
-Your main objective is to create an outstanding README that clearly demonstrates the scale, originality, technical depth and scientific integrity of my quantitative research project.
+```bash
+cd nse-monthly-seasonality-research
+```
 
-Imagine that a quantitative research recruiter, portfolio manager, Python developer or experienced financial researcher discovers this repository for the first time.
+The notebook can also be opened using a compatible local Jupyter environment with the required dependencies installed.
 
-They should immediately understand what the project does, why it matters, how the research was conducted, what was discovered and how they can independently reproduce or inspect the results.
+---
 
-Make it impressive through genuine evidence, thoughtful documentation and professional presentation — not exaggerated claims.
+## Technology Stack
 
-Now analyse all available project context and generate the complete README.
+| Technology | Purpose |
+|---|---|
+| Python | Quantitative research framework |
+| Pandas | Financial data processing |
+| NumPy | Numerical computations |
+| SciPy | Statistical analysis |
+| Statsmodels | Statistical inference and multiple-testing correction |
+| DuckDB | Analytical data processing |
+| Parquet / PyArrow | Efficient historical data storage |
+| Matplotlib | Research visualisation |
+| yfinance | Historical market-data retrieval |
+| Google Colab / Jupyter | Research execution environment |
+| HTML | Navigable research report |
+
+---
+
+## Limitations & Research Considerations
+
+| Limitation | Research implication |
+|---|---|
+| Survivorship bias | Historical stock universe excludes certain delisted and failed companies |
+| Limited sample sizes | Each calendar month generally has relatively few yearly observations |
+| Multiple testing | Attractive patterns may occur purely by chance |
+| Market-data quality | Yahoo Finance may contain missing or inaccurate historical observations |
+| Dividend exclusion | Primary statistics use price returns rather than total returns |
+| Benchmark limitations | Monthly open-to-close index returns are not continuous buy-and-hold total returns |
+| Transaction-cost assumptions | Actual brokerage, taxes, slippage and market impact may differ |
+| Execution assumptions | Trading at historical opening and closing prices is not assured |
+| Changing market regimes | Historical seasonal relationships may weaken or disappear |
+| Retrospective validation | Out-of-sample results do not constitute live performance |
+
+Statistical significance does not necessarily imply economic significance or future profitability.
+
+---
+
+## Future Research Directions
+
+| Research direction | Objective |
+|---|---|
+| Point-in-time stock universe | Reduce survivorship bias |
+| Seasonality + Momentum | Evaluate combined selection rules |
+| Seasonality + Relative Strength | Investigate benchmark-relative performance |
+| Sector Rotation | Study calendar-month sector allocation |
+| Liquidity Filters | Improve execution realism |
+| Advanced Portfolio Optimisation | Evaluate risk-adjusted allocation |
+| Forward Testing | Evaluate persistence using genuinely unseen market data |
+
+---
+
+## Author
+
+**Tushar | TusharQLab**
+
+Independent quantitative research focused on Indian financial markets, systematic trading, statistical analysis and market-data research.
+
+- **GitHub:** [@TusharQLab](https://github.com/TusharQLab)
+- **LinkedIn:** [TusharQLab](https://www.linkedin.com/in/tusharqlab-~-2a96b1253/)
+
+Research discussions, constructive feedback, methodological improvements and independent replication are welcome.
+
+---
+
+## Support the Research
+
+If you find this project useful:
+
+- ⭐ Star this repository.
+- 🍴 Fork the project to conduct independent research.
+- 🔔 Follow [TusharQLab on GitHub](https://github.com/TusharQLab).
+- 🤝 Connect with me on [LinkedIn](https://www.linkedin.com/in/tusharqlab-~-2a96b1253/).
+
+## License
+
+This project is licensed under the [MIT License](LICENSE). Third-party market data remains subject to its respective provider's terms.
+
+---
+
+## Disclaimer
+
+This project is intended exclusively for educational, statistical and quantitative research purposes.
+
+Nothing in this repository constitutes investment advice, stock recommendations, buy or sell signals, or a guarantee of future profitability.
+
+Historical and backtested performance may not reflect actual trading results. Independent research, validation and risk assessment are essential.
+
+---
+
+*Built for empirical market research, systematic analysis and evidence-based financial decision-making.*
+
+**Research before assumptions. Evidence before conviction.**
